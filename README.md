@@ -189,7 +189,7 @@ cd loop
 ### Put the harness in place
 
 The loop changes `harness/`, so it must be a tracked folder in your copy of this repository. The study started from
-FinanceHarness commit `1573d093136bec259a4b816e18e594613bb78772` (11 hand fixes on top of upstream FinanceHarness,
+FinanceHarness commit `1573d093136bec259a4b816e18e594613bb78772`, tagged `finance-autoresearch-start` on the fork (11 hand fixes on top of upstream FinanceHarness,
 before the loop), which is on the main branch of the public fork:
 
 ```bash
