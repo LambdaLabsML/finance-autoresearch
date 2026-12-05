@@ -1,0 +1,9 @@
+Finance Autoresearch loop
+Copyright 2026 Lambda, Inc.
+
+This product includes software developed at Lambda, Inc.
+
+The loop improves FinanceHarness (https://github.com/Yijia-Xiao/FinanceHarness) by Yijia Xiao, licensed under the
+Apache License, Version 2.0. FinanceHarness itself is not included in this repository: it is placed in harness/ by
+the user (see README.md). lab/runner/ was written to run FinanceHarness on Vals AI's Finance Agent v2 public questions
+and to grade them with NVIDIA's NeMo Gym; neither is included.

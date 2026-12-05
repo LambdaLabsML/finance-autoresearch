@@ -1,0 +1,13 @@
+runs/
+__pycache__/
+*.pyc
+.venv/
+*.log
+
+# The Lab (written at the repository root by the lab server and its agents in their clone)
+/.the_lab/
+/.claude/
+/.mcp.json
+/PROMPT.md
+/.the_lab.agentid
+/.the_lab.link
