@@ -134,6 +134,9 @@ input[type="range"] { accent-color: var(--accent); width: min(260px, 60vw); }
 /* Sources */
 .sources { font-size: 13px; color: var(--fg-2); }
 .sources li { margin-bottom: 0.6em; }
+.article-qr { margin: 40px 0 0; }
+.article-qr img { display: block; height: auto; }
+.article-qr figcaption { margin-top: 10px; font-size: 13px; color: var(--fg-2); }
 .foot { max-width: var(--wide); margin: 64px auto 0; padding-top: 18px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
 .subhead { font-family: var(--font-head); font-weight: 600; font-size: clamp(21px, 2.6vw, 27px); line-height: 1.2; letter-spacing: -0.01em; margin: 40px 0 18px; }
@@ -392,6 +395,10 @@ input[type="range"] { accent-color: var(--accent); width: min(260px, 60vw); }
           setTimeout(() => { b.textContent = 'Copy'; }, 1500);
         });
       </script>
+      <figure class="article-qr" id="article-qr">
+        <img src="article-qr.png" width="215" height="215" alt="QR code for this article">
+        <figcaption>Scan to read on your phone, or <a href="https://lambdalabsml.github.io/finance-autoresearch/">open the published article</a>.</figcaption>
+      </figure>
     </div>
     <div class="foot"><span class="label">Lambda × UCLA · Small models, better harnesses</span><span class="label">November 30, 2026</span></div>
   </section>
