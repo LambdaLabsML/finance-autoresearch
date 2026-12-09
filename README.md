@@ -377,6 +377,23 @@ To prepare and start protocol v2:
    harness's tries on the analysis halves and an audit of conventions in the harness; that audit is not published.
 4. Measure the starting bar and follow the start-up steps in [`lab/loop/v2/README.md`](lab/loop/v2/README.md).
 
+## Citation
+
+If you use this work, please cite the write-up ([`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository"
+button gives the same in APA and BibTeX):
+
+```bibtex
+@misc{jain2026financeautoresearch,
+  author       = {Jain, Devina},
+  title        = {How {AI} Agents Made an Open Model a Better Finance Researcher},
+  howpublished = {Finance Autoresearch at Lambda},
+  year         = {2026},
+  month        = nov,
+  url          = {https://lambdalabsml.github.io/finance-autoresearch/},
+  note         = {Code: https://github.com/LambdaLabsML/finance-autoresearch}
+}
+```
+
 ## License
 
 Apache License 2.0; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). Copyright 2026 Lambda, Inc. FinanceHarness, which

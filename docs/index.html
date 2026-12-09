@@ -362,6 +362,36 @@ input[type="range"] { accent-color: var(--accent); width: min(260px, 60vw); }
         <li data-ek="67e5efbefd" data-comment-target><strong>Models and serving:</strong> <a href="https://huggingface.co/Qwen">Qwen</a> open models, served with <a href="https://github.com/vllm-project/vllm">vLLM</a> on Lambda B200 GPUs.</li>
         <li data-ek="201b0d243d" data-comment-target><strong>Ranges</strong> are 95% ranges over questions; two versions are compared question by question. <strong>Costs:</strong> open models are priced as B200 GPU time at $6.69 per GPU-hour, start-up and grading included; closed models at list price.</li>
       </ul>
+      <div class="cite" id="cite">
+        <span class="label">Cite this page</span>
+        <p>Devina Jain. 2026. <em>How AI Agents Made an Open Model a Better Finance Researcher.</em> Finance Autoresearch at Lambda, November 30, 2026. https://lambdalabsml.github.io/finance-autoresearch/</p>
+        <div class="cite-box"><button type="button" class="cite-copy" aria-label="Copy BibTeX">Copy</button><pre id="cite-bib">@misc{jain2026financeautoresearch,
+  author       = {Jain, Devina},
+  title        = {How {AI} Agents Made an Open Model a Better Finance Researcher},
+  howpublished = {Finance Autoresearch at Lambda},
+  year         = {2026},
+  month        = nov,
+  url          = {https://lambdalabsml.github.io/finance-autoresearch/},
+  note         = {Code: https://github.com/LambdaLabsML/finance-autoresearch}
+}</pre></div>
+      </div>
+      <style>
+        .cite { margin-top: 40px; display: grid; gap: 12px; }
+        .cite p { margin: 0; }
+        .cite-box { position: relative; border: 1px solid var(--rule); }
+        .cite-box pre { margin: 0; padding: 14px 16px; overflow-x: auto; font-family: var(--font-mono); font-size: 12px; line-height: 1.5; color: var(--fg); white-space: pre; }
+        .cite-copy { position: absolute; top: 8px; right: 8px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--meta); background: var(--bg); border: 1px solid var(--rule); padding: 4px 8px; cursor: pointer; }
+        .cite-copy:hover { color: var(--fg); }
+      </style>
+      <script>
+        document.querySelector('.cite-copy').addEventListener('click', async (e) => {
+          const b = e.currentTarget, t = document.getElementById('cite-bib').textContent;
+          try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; }
+          catch (_) { const r = document.createRange(); r.selectNodeContents(document.getElementById('cite-bib'));
+                       const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); b.textContent = 'Selected'; }
+          setTimeout(() => { b.textContent = 'Copy'; }, 1500);
+        });
+      </script>
     </div>
     <div class="foot"><span class="label">Lambda × UCLA · Small models, better harnesses</span><span class="label">November 30, 2026</span></div>
   </section>
